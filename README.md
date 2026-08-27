@@ -1,0 +1,1 @@
+Public legal pages for Altitude. Source of truth for in-app copy is ios/Altitude/Legal/LegalCopy.swift in the private app repo.\n

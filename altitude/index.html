@@ -3,15 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Altitude</title>
+  <title>Altitude: help and support</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1.5rem; color: #0C2A47; line-height: 1.55; }
-    a { color: #0C2A47; }
+    :root { color-scheme: light dark; --ink: #0C2A47; --muted: #4A6178; --accent: #2F6FB3; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #E8EEF5; --muted: #9FB2C6; --accent: #8DB8E8; } body { background: #0A1726; } }
+    body { font-family: Georgia, "Times New Roman", serif; max-width: 42rem; margin: 3.5rem auto; padding: 0 1.5rem; color: var(--ink); line-height: 1.6; }
+    a { color: var(--accent); }
+    nav { color: var(--muted); font-size: 0.92rem; }
+    h1 { font-weight: 400; font-size: 2.4rem; margin: 1.2rem 0 0.2rem; }
+    h2 { font-weight: 400; font-size: 1.45rem; margin: 2.2rem 0 0.4rem; }
   </style>
 </head>
 <body>
+  <nav>Altitude · <a href="privacy/">Privacy</a> · <a href="terms/">Terms</a> · <a href="acknowledgements/">Acknowledgements</a></nav>
   <h1>Altitude</h1>
-  <p>Focus session = one flight.</p>
-  <p><a href="privacy/">Privacy Policy</a> · <a href="terms/">Terms of Use</a></p>
+  <p>Altitude turns focus time into flight. Pick a route, stay with your work until you land, and grow your own airport.</p>
+  <h2>Contact support</h2>
+  <p>Email <a href="mailto:getaltitudeapp@gmail.com">getaltitudeapp@gmail.com</a>. Include your device, your iOS or iPadOS version and what happened.</p>
+  <h2>Altitude Pass and purchases</h2>
+  <p>Your first 50 hours of flying are free. To recover a purchase on another device, use Restore Purchases in Settings, on the Altitude Pass screen or in the Aircraft Shop. You can change or cancel a subscription in your <a href="https://apps.apple.com/account/subscriptions">Apple Account settings</a>, and ask Apple for a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+  <h2>Your data</h2>
+  <p>You can choose what friends see, download your data, or delete your account in the app's Settings.</p>
 </body>
 </html>
